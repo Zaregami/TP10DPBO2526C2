@@ -1,0 +1,11 @@
+<tr>
+    <td>{{id}}</td>
+    <td>{{buku}}</td>
+    <td>{{pengulas}}</td>
+    <td>{{rating}} / 5</td>
+    <td>{{komentar}}</td>
+    <td>
+        <a class="btn small" href="index.php?entity=ulasan&action=edit&id={{id}}">Edit</a>
+        <a class="btn small red" href="index.php?entity=ulasan&action=delete&id={{id}}" onclick="return confirm('yakin hapus?')">Hapus</a>
+    </td>
+</tr>

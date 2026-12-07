@@ -1,0 +1,10 @@
+<h2>{{judul_form}}</h2>
+<form method="post" action="index.php?entity=kategori&action=save">
+    <input type="hidden" name="id" value="{{id}}">
+    <label>Nama</label>
+    <input type="text" name="nama" value="{{nama}}" required>
+    <label>Deskripsi</label>
+    <input type="text" name="deskripsi" value="{{deskripsi}}">
+    <button class="btn" type="submit">Simpan</button>
+    <a href="index.php?entity=kategori">Batal</a>
+</form>

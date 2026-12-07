@@ -1,0 +1,14 @@
+<h2>{{judul_form}}</h2>
+<form method="post" action="index.php?entity=buku&action=save">
+    <input type="hidden" name="id" value="{{id}}">
+    <label>Judul</label>
+    <input type="text" name="judul" value="{{judul}}" required>
+    <label>Tahun</label>
+    <input type="number" name="tahun" value="{{tahun}}" required>
+    <label>Penulis</label>
+    <select name="penulis_id" required>{{opsi_penulis}}</select>
+    <label>Kategori</label>
+    <select name="kategori_id" required>{{opsi_kategori}}</select>
+    <button class="btn" type="submit">Simpan</button>
+    <a href="index.php?entity=buku">Batal</a>
+</form>

@@ -1,0 +1,14 @@
+<h2>{{judul_form}}</h2>
+<form method="post" action="index.php?entity=ulasan&action=save">
+    <input type="hidden" name="id" value="{{id}}">
+    <label>Buku</label>
+    <select name="buku_id" required>{{opsi_buku}}</select>
+    <label>Pengulas</label>
+    <input type="text" name="pengulas" value="{{pengulas}}" required>
+    <label>Rating (1-5)</label>
+    <input type="number" name="rating" min="1" max="5" value="{{rating}}" required>
+    <label>Komentar</label>
+    <input type="text" name="komentar" value="{{komentar}}">
+    <button class="btn" type="submit">Simpan</button>
+    <a href="index.php?entity=ulasan">Batal</a>
+</form>
