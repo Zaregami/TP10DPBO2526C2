@@ -25,3 +25,4 @@ relasi (pk-fk): buku -> penulis, buku -> kategori, ulasan -> buku. semua tabel a
 
 ## dokumentasi
 screenrecord ada di folder `dokumentasi/`
+atau https://drive.google.com/file/d/1Xav21aXT35okmk6UOTtpZBYd1t3B_ePt/view?usp=sharing
